@@ -1,0 +1,1565 @@
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InstallHermes - Installation Hermes Agent en 48h</title>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<!-- OpenGraph -->
+<meta property="og:title" content="InstallHermes - Installation Hermes Agent en 48h"/>
+<meta property="og:description" content="Configurez votre agent Hermes Agent en moins de 48h. Développeur dédié, support inclus."/>
+<meta property="og:image" content="og-image.jpg"/>
+<meta property="og:url" content="https://installhermes.io"/>
+<meta property="og:type" content="website"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Space Grotesque + DM Serif Display -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Space Grotesk', 'sans-serif'],
+            serif: ['DM Serif Display', 'serif'],
+          },
+          colors: {
+            'brand-bg': '#f9f7f2',
+            'brand-dark': '#2d2926',
+            'brand-accent': '#a68a64',
+            'brand-card': '#ffffff',
+            'brand-border': '#e5e1d8',
+            'brand-blue': '#256af4',
+            'brand-green': '#22c55e',
+          },
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-glassmorphism">
+    /* Glassmorphism styles for Hero */
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-bg-overlay {
+      background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.6) 100%);
+    }
+
+    @media (max-width: 768px) {
+      .video-bg {
+        display: none;
+      }
+      .hero-bg-overlay {
+        background-image: url('mobile-preview.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+    }
+
+    .digital-font {
+      font-family: 'Space Grotesk', monospace;
+      letter-spacing: -0.05em;
+    }
+
+    .pill-input-container {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 9999px;
+    }
+
+    /* Tab button styles */
+    .tab-btn {
+      border-bottom: 2px solid transparent;
+    }
+    .tab-btn.active {
+      border-bottom-color: #1a1a1a;
+      color: inherit;
+    }
+    .tab-btn:not(.active):hover {
+      color: #1a1a1a;
+    }
+
+    /* Container frame style */
+    .outer-frame {
+      background-color: #fdf5f3;
+      min-height: 100vh;
+    }
+
+    .inner-content {
+      border-radius: 24px;
+      overflow: hidden;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    /* Video background */
+    .video-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    
+    /* Rest of site styles */
+    h1, h2, h3, .font-serif-custom {
+      font-family: 'DM Serif Display', serif;
+      letter-spacing: -0.02em;
+    }
+    
+    .card-shadow {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+    
+    .accordion-item:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+<!-- BEGIN: HERO SECTION WITH GLASSMORPHISM -->
+<div class="outer-frame p-4 md:p-6">
+<div class="inner-content">
+<!-- Video Background -->
+<video autoplay loop muted playsinline class="video-bg">
+<source src="https://long-mode-fb7b.lucas-bazin0.workers.dev/" type="video/mp4"/>
+</video>
+<div class="absolute inset-0 hero-bg-overlay z-0"></div>
+
+<!-- Main Section -->
+<section class="relative h-full min-h-screen flex flex-col items-center justify-between p-6 md:p-12">
+<!-- BEGIN: MainHeader -->
+<header class="relative z-10 w-full max-w-7xl flex items-center justify-between">
+<!-- Logo -->
+<div class="flex items-center gap-2" data-purpose="logo-container">
+<img src="whiteicon_png.png" alt="InstallHermes" class="w-[55px] h-[55px] object-contain">
+<span class="text-2xl font-bold tracking-tight text-white">installhermes</span>
+</div>
+<!-- Navigation -->
+<nav class="hidden md:flex items-center gap-1 glass-nav px-4 py-1.5 rounded-full" data-purpose="main-navigation">
+<a class="px-4 py-1.5 text-sm font-medium text-white hover:text-gray-300 transition-colors" href="#features" data-i18n="nav_how">Comment ça marche</a>
+<a class="px-4 py-1.5 text-sm font-medium text-white hover:text-gray-300 transition-colors" href="#usecases"data-i18n="cas_usage" data-i18n="cas_usage">Cas d'usage</a>
+<a class="px-4 py-1.5 text-sm font-medium text-white hover:text-gray-300 transition-colors" href="#pricing" data-i18n="nav_pricing">Tarifs</a>
+<a class="px-4 py-1.5 text-sm font-medium text-white hover:text-gray-300 transition-colors" href="#faq" data-i18n="nav_faq">FAQ</a>
+</nav>
+<!-- CTA Buttons -->
+<div class="flex items-center gap-2">
+<button id="lang-toggle" class="bg-white/10 hover:bg-white/20 text-white px-3 py-2 rounded-full text-xs font-bold transition-all border border-white/20">
+          EN
+        </button>
+        <a href="https://cal.com/installhermes/15min" class="bg-black/80 hover:bg-black text-white px-4 py-2 rounded-full text-sm font-medium transition-all border border-white/10" data-purpose="header-cta" data-i18n="btn_book">
+          Réserver
+        </a>
+</div>
+</header>
+<!-- END: MainHeader -->
+
+<!-- BEGIN: Hero Content -->
+<main class="relative z-10 w-full max-w-7xl flex flex-col md:flex-row items-end justify-between mt-20 mb-10 gap-12">
+<!-- Left: Headline and Email Input -->
+<div class="w-full md:w-1/2 flex flex-col gap-8 pb-10">
+<h1 class="text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight max-w-xl text-white font-sans" data-i18n="hero_title">
+            Nous configurons votre agent Hermes Agent chez vous en 48h.
+          </h1>
+<div class="flex flex-col sm:flex-row gap-2 sm:gap-0">
+<div class="pill-input-container p-1.5 flex items-center w-full shadow-2xl">
+<input id="hero-email" class="bg-transparent border-none focus:ring-0 text-black placeholder:text-gray-500 w-full px-4 sm:px-6 py-2 text-sm" placeholder="Votre email" data-i18n-placeholder="placeholder_email" type="email"/>
+<button id="hero-book-btn" class="bg-black text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full font-medium text-xs sm:text-sm whitespace-nowrap" data-i18n="btn_reserver">
+              Réserver votre appel
+            </button>
+</div>
+</div>
+</div>
+<!-- Right: Glassmorphic Cards -->
+<div class="w-full md:w-auto flex flex-col md:flex-row gap-4 overflow-hidden" data-purpose="feature-cards">
+<!-- Card 1: Remote Option -->
+<div class="glass-card p-6 md:p-8 rounded-2xl md:rounded-[32px] w-full md:w-64 flex flex-col justify-between min-h-[220px] md:min-h-[280px]">
+<div>
+<div class="digital-font text-4xl md:text-5xl font-medium mb-4 text-white">90%</div>
+<p class="text-gray-200 text-xs md:text-sm leading-relaxed" data-i18n="economie_desc">
+<strong data-i18n="economie_annuel"data-i18n="economie_90">d'économie annuel</strong><br/>
+                C'est ce que vous allez économiser en automatisant vos tâches avec Hermes Agent.
+              </p>
+</div>
+<p class="text-[10px] uppercase tracking-widest text-gray-400 mt-4 md:mt-6 font-bold" data-i18n="via_agent">VIA UN AGENT SUR-MESURE</p>
+</div>
+<!-- Card 2: Physical Option -->
+<div class="glass-card p-5 md:p-6 rounded-2xl md:rounded-[32px] w-full md:w-80 flex flex-col gap-4 md:gap-6">
+<div class="flex flex-col gap-2 md:gap-3">
+<div class="flex items-center gap-2 text-[10px] md:text-xs font-semibold text-gray-300" data-i18n="offre_physique">
+<svg class="text-white" data-i18n="offre_physique_icon" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><rect height="18" rx="2" width="18" x="3" y="3"></rect><path d="M7 7h10M7 12h10M7 17h10"></path></svg>
+                OFFRE PHYSIQUE
+              </div>
+<div class="text-2xl md:text-3xl font-bold text-white">6,000€</div>
+<p class="text-[10px] md:text-xs text-gray-300 leading-relaxed italic" data-i18n="mac_desc_italic">
+                "Installation sur Mac Mini dédié. L'expérience Hermes Agent ultime avec une latence minimale et une confidentialité totale."
+              </p>
+</div>
+<div class="flex items-center gap-3 mt-auto pt-3 md:pt-4 border-t border-white/10">
+<div class="w-8 h-8 md:w-10 md:h-10 rounded-lg overflow-hidden bg-[#f9f7f2] flex items-center justify-center">
+<span class="text-black font-bold text-xs md:text-sm">LB</span>
+</div>
+<div>
+<div class="text-xs md:text-sm font-bold text-white" data-i18n="founder_name">Johra</div>
+<div class="text-[8px] md:text-[10px] text-gray-400" data-i18n="founder_title">Fondateur, InstallHermes</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- END: Hero Content -->
+
+<!-- Footer -->
+<footer class="relative z-10 w-full max-w-7xl pt-4 border-t border-white/5 flex justify-between items-center text-[10px] uppercase tracking-widest text-gray-500">
+<div>© 2026 InstallHermes</div>
+<div class="flex gap-6">
+<a class="hover:text-white transition-colors" href="#">Privacy</a>
+<a class="hover:text-white transition-colors" href="#">Terms</a>
+</div>
+</footer>
+</section>
+</div>
+</div>
+<!-- END: HERO SECTION -->
+
+<!-- BEGIN: How It Works -->
+<section class="px-6 py-16 md:py-32 bg-brand-bg" id="features">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-16">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brand-dark/40" data-i18n="comment_ca_marche">Comment ça marche</span>
+<h2 class="text-4xl md:text-6xl font-serif mt-6 mb-8" data-i18n="hero_subtitle">Il comprend le contexte, utilise vos outils et passe à l'action.</h2>
+<p class="text-brand-dark/60 max-w-3xl mx-auto" data-i18n="hero_desc">De la gestion du support au développement de votre entreprise, tout se gère au sein des systèmes que votre équipe utilise déjà. <span data-i18n="hero_desc"></span></p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<!-- Step 1: Réservation -->
+<div class="bg-white border border-brand-border rounded-xl p-10">
+<span class="text-[10px] font-bold tracking-widest text-brand-dark/30 uppercase" data-i18n="01_contexte">01 Contexte</span>
+<h3 class="text-2xl font-serif mt-3 mb-4" data-i18n="contexte_title">Connaît le contexte.</h3>
+<p class="text-brand-dark/60 mb-6 leading-relaxed" data-i18n="contexte_desc">Votre agent comprends le contexte, lis votre documentation, analyse l'historique de discussion et agis pour que personne n'ait à se répéter.</p>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1.5 bg-brand-bg border border-brand-border rounded-full text-[10px] font-bold uppercase tracking-widest text-brand-dark/50" data-i18n="tag_client">Client</span>
+<span class="px-3 py-1.5 bg-brand-bg border border-brand-border rounded-full text-[10px] font-bold uppercase tracking-widest text-brand-dark/50" data-i18n="tag_memoire">Mémoire</span>
+<span class="px-3 py-1.5 bg-brand-bg border border-brand-border rounded-full text-[10px] font-bold uppercase tracking-widest text-brand-dark/50" data-i18n="tag_doc">Documentation</span>
+</div>
+<div class="bg-brand-bg rounded-xl border border-brand-border p-5 shadow-sm md:min-h-[220px] min-h-[280px]" id="chat-container">
+<div class="space-y-4" id="chat-messages">
+<!-- Message 1: David Gontrain (gauche) -->
+<div class="flex items-start gap-3" id="msg-david" style="display:none;">
+<div class="w-9 h-9 rounded-full bg-gray-300 flex-shrink-0 flex items-center justify-center text-[10px] font-bold text-gray-600">DG</div>
+<div class="flex-1">
+<p class="text-sm font-bold" data-i18n="david_name">David Gontrain</p>
+<p class="text-brand-dark/70 text-sm" id="text-david"></p>
+</div>
+</div>
+<!-- Typing indicator for David -->
+<div class="flex items-start gap-3" id="typing-david">
+<div class="w-9 h-9 rounded-full bg-gray-300 flex-shrink-0 flex items-center justify-center text-[10px] font-bold text-gray-600">DG</div>
+<div>
+<p class="text-sm font-bold" data-i18n="david_name">David Gontrain</p>
+<div class="flex gap-1 mt-1">
+<span class="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></span>
+<span class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay:0.1s"></span>
+<span class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay:0.2s"></span>
+</div>
+</div>
+</div>
+<!-- Message 2: Sarah (droite) -->
+<div class="flex items-start gap-3 flex-row-reverse" id="msg-sarah" style="display:none;">
+<div class="w-9 h-9 rounded-full bg-black flex-shrink-0 flex items-center justify-center text-[10px] font-bold text-white">S</div>
+<div class="flex-1 text-right">
+<p class="text-sm font-bold" data-i18n="sarah_name">Sarah, Support <span data-i18n="sarah_emoji">🦞</span></p>
+<p class="text-brand-dark/70 text-sm" id="text-sarah"></p>
+</div>
+</div>
+<!-- Typing indicator for Sarah -->
+<div class="flex items-start gap-3 flex-row-reverse" id="typing-sarah" style="display:none;">
+<div class="w-9 h-9 rounded-full bg-black flex-shrink-0 flex items-center justify-center text-[10px] font-bold text-white">S</div>
+<div class="text-right">
+<p class="text-sm font-bold" data-i18n="sarah_name">Sarah, Support <span data-i18n="sarah_emoji">🦞</span></p>
+<div class="flex gap-1 mt-1 justify-end">
+<span class="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></span>
+<span class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay:0.1s"></span>
+<span class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay:0.2s"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 2: Installation -->
+<div class="bg-white border border-brand-border rounded-xl p-10">
+<span class="text-[10px] font-bold tracking-widest text-brand-dark/30 uppercase"data-i18n="02_outils">02 OUTILS</span>
+<h3 class="text-2xl font-serif mt-3 mb-4"data-i18n="outils_title">Travaille avec vos outils.</h3>
+<p class="text-brand-dark/60 mb-10 leading-relaxed">Il utilise directement votre boîte mail, votre CRM et l'agenda, ce qui lui permet de travailler directement là où se trouvent les informations.</p>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+<!-- Grande carte à gauche -->
+<div class="md:col-span-2 p-6 bg-brand-bg border border-brand-border rounded-xl flex flex-col min-h-[220px] md:min-h-[285px]" id="left-card">
+<div class="flex items-center gap-3 mb-3">
+<div id="left-spinner" class="w-4 h-4 border-2 border-brand-dark/20 border-t-brand-dark rounded-full animate-spin"></div>
+<span class="text-[9px] font-bold uppercase tracking-widest text-brand-dark/40" data-i18n="en_direct">En direct</span>
+</div>
+<h4 class="text-lg font-bold mb-2" id="left-title" data-i18n="tools_step1_title">Lis le mail et comprends le contexte</h4>
+<p class="text-sm text-brand-dark/60" id="left-desc" data-i18n="tools_step1_desc">Consulte l'historique des mails de ce client pour comprendre plus en détail</p>
+<style>
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-slide {
+  animation: fadeSlideIn 0.4s ease-out forwards;
+}
+</style>
+</div>
+<!-- 4 petites cartes à droite -->
+<div class="md:col-span-3 grid grid-cols-1 gap-2">
+<div class="flex items-center justify-between p-3 bg-brand-bg border border-brand-border rounded-xl" id="card-gmail">
+<div>
+<div class="flex items-center gap-2">
+<img src="gmail-logo.png" class="w-5 h-5">
+<span class="text-xs font-medium">Gmail</span>
+</div>
+<span class="text-[10px] text-brand-dark/40 block mt-0.5 ml-7" data-i18n="tool_gmail">Lis le mail</span>
+</div>
+<div id="status-gmail" class="w-4 h-4"></div>
+</div>
+<div class="flex items-center justify-between p-3 bg-brand-bg border border-brand-border rounded-xl" id="card-hubspot">
+<div>
+<div class="flex items-center gap-2">
+<img src="hubspot-logo.png" class="w-5 h-5 rounded-full">
+<span class="text-xs font-medium">Hubspot</span>
+</div>
+<span class="text-[10px] text-brand-dark/40 block mt-0.5 ml-7" data-i18n="tool_hubspot">Consulte Hubspot</span>
+</div>
+<div id="status-hubspot" class="w-4 h-4"></div>
+</div>
+<div class="flex items-center justify-between p-3 bg-brand-bg border border-brand-border rounded-xl" id="card-calendar">
+<div>
+<div class="flex items-center gap-2">
+<img src="calendar-logo.png" class="w-5 h-5">
+<span class="text-xs font-medium">Calendrier</span>
+</div>
+<span class="text-[10px] text-brand-dark/40 block mt-0.5 ml-7" data-i18n="tool_calendar">Vérifie les dispos</span>
+</div>
+<div id="status-calendar" class="w-4 h-4"></div>
+</div>
+<div class="flex items-center justify-between p-3 bg-brand-bg border border-brand-border rounded-xl" id="card-browser">
+<div>
+<div class="flex items-center gap-2">
+<img src="browser-logo.png" class="w-5 h-5">
+<span class="text-xs font-medium">Navigateur</span>
+</div>
+<span class="text-[10px] text-brand-dark/40 block mt-0.5 ml-7" data-i18n="tool_browser">Confirme le tout</span>
+</div>
+<div id="status-browser" class="w-4 h-4"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 3: Mise en production -->
+<div class="bg-white border border-brand-border rounded-xl p-10 w-full">
+<div class="text-center mb-10">
+<span class="text-[10px] font-bold tracking-widest text-brand-dark/30 uppercase"data-i18n="03_suivi" data-i18n="03_suivi">03 SUIVI</span>
+<h3 class="text-2xl font-serif mt-3 mb-4">Agit de manière proactive.</h3>
+<p class="text-brand-dark/60">Il continue à fonctionner même après les heures de bureau, met à jour les modifications apportées et fournit un rapport complet dès le lendemain matin pour votre café.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10 bg-brand-bg border border-brand-border rounded-2xl p-8 max-w-4xl mx-auto shadow-sm">
+<div class="min-h-[220px] md:min-h-[100px]">
+<span class="text-[9px] font-bold uppercase tracking-widest text-brand-dark/30" data-i18n="team_sleep">Pendant que l'équipe dort</span>
+<p class="text-sm font-bold mt-2 leading-relaxed" id="bilan-left-title">Je passe en revue les fils de discussion qui ne peuvent pas attendre demain matin.</p>
+<div class="mt-4 flex items-center gap-2 text-[10px] font-bold text-green-600">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600 animate-pulse"></span>
+Toujours en arrière-plan
+</div>
+<p class="text-[11px] text-brand-dark/50 mt-2">Le travail se poursuit dans le calme, et l'équipe se concentre sur la prochaine étape plutôt que sur un nouveau problème en suspens.</p>
+</div>
+<div>
+<div class="mb-4">
+<span class="text-[9px] font-bold uppercase tracking-widest text-brand-dark/30" data-i18n="morning_report">Bilan du matin</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-start gap-3 pb-4 border-b border-brand-dark/10" id="bilan-1">
+<div id="status-bilan-1" class="w-4 h-4 flex-shrink-0 mt-0.5"></div>
+<div>
+<p class="text-xs font-bold">4 réponses envoyées</p>
+<p class="text-[11px] text-brand-dark/50 mt-0.5">Les fils de discussion des clients inactifs ont reçu une réponse pendant la nuit.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 py-4 border-b border-brand-dark/10" id="bilan-2">
+<div id="status-bilan-2" class="w-4 h-4 flex-shrink-0 mt-0.5"></div>
+<div>
+<p class="text-xs font-bold">Mise à jour du CRM</p>
+<p class="text-[11px] text-brand-dark/50 mt-0.5">Les notes et les modifications de prix ont déjà été enregistrées.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 pt-4" id="bilan-3">
+<div id="status-bilan-3" class="w-4 h-4 flex-shrink-0 mt-0.5"></div>
+<div>
+<p class="text-xs font-bold">1 suivi en attente</p>
+<p class="text-[11px] text-brand-dark/50 mt-0.5">Tout ce qui nécessite encore une validation est en attente de la part de l'équipe.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<a href="https://cal.com/installhermes/15min" class="bg-brand-dark text-white px-10 py-3 rounded-full font-medium text-sm hover:opacity-90 transition-opacity">Réserver maintenant →</a>
+</div>
+</div>
+</section>
+<!-- END: How It Works -->
+
+<!-- BEGIN: Use Cases Section -->
+<section class="px-6 py-16 md:py-32 bg-brand-bg min-h-screen flex items-center" id="usecases">
+<div class="max-w-6xl mx-auto w-full">
+<div class="text-center mb-12">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brand-dark/40"data-i18n="cas_usage" data-i18n="cas_usage">Cas d'usage</span>
+<h2 class="text-5xl md:text-6xl font-serif mt-6 mb-8 text-balance"data-i18n="cas_usage_desc" data-i18n="cas_usage_desc">Des agents Hermes Agent pour tous vos besoins.</h2>
+<p class="text-brand-dark/60 max-w-2xl mx-auto leading-relaxed"data-i18n="cas_usage_sub">Commencez avec un agent, prouvez sa valeur rapidement, puis déployez-le sur tous vos workflows.</p>
+</div>
+<!-- Use Case Tabs -->
+<div class="flex flex-wrap justify-center gap-8 mb-12">
+<button class="pb-4 border-b-2 border-brand-dark font-medium text-xs uppercase tracking-widest tab-btn active" data-tab="installation">Support</button>
+<button class="pb-4 text-brand-dark/40 font-medium text-xs uppercase tracking-widest hover:text-brand-dark transition-colors tab-btn" data-tab="configuration">Manager</button>
+<button class="pb-4 text-brand-dark/40 font-medium text-xs uppercase tracking-widest hover:text-brand-dark transition-colors tab-btn" data-tab="deploiement">Immobilier</button>
+<button class="pb-4 text-brand-dark/40 font-medium text-xs uppercase tracking-widest hover:text-brand-dark transition-colors tab-btn" data-tab="support">Dev</button>
+<button class="pb-4 text-brand-dark/40 font-medium text-xs uppercase tracking-widest hover:text-brand-dark transition-colors tab-btn" data-tab="formation">Graphiste</button>
+</div>
+<!-- Tab Content Area -->
+<div class="bg-white border border-brand-border rounded-2xl overflow-hidden grid grid-cols-1 md:grid-cols-5 min-h-[460px]">
+<div class="p-12 md:col-span-2 border-r border-brand-border bg-white md:bg-transparent" id="uc-left">
+<span class="text-[10px] font-bold text-orange-600 uppercase tracking-widest" id="uc-badge">Installation complète</span>
+<h3 class="text-4xl font-serif mt-6 mb-12 leading-[1.1]" id="uc-title">Installation en 48h, prêt à l'emploi.</h3>
+<div class="space-y-8" id="uc-features">
+<div>
+<span class="text-[9px] font-bold uppercase tracking-widest text-brand-dark/40 block mb-3">Inclus</span>
+<ul class="space-y-1.5 text-sm font-bold" id="uc-inclus">
+<li>Hermes Agent Gateway configuré</li>
+<li>Agents personnalisés</li>
+<li>Skills installés</li>
+</ul>
+</div>
+<div>
+<span class="text-[9px] font-bold uppercase tracking-widest text-brand-dark/40 block mb-3">Options</span>
+<p class="text-sm font-bold" id="uc-options">Remote VPS ou Mac Mini dédié</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-3 bg-white p-10 flex flex-col justify-center">
+<div class="bg-brand-bg/40 rounded-2xl p-8 border border-brand-border/50 h-full relative">
+<span class="text-[10px] font-bold text-brand-dark/30 uppercase tracking-widest block mb-8">Exemple live</span>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="w-9 h-9 rounded-full bg-blue-50 flex-shrink-0"></div>
+<div class="bg-white border border-brand-border rounded-xl p-5 text-sm shadow-sm flex-1">
+<p class="font-bold text-[11px] mb-1">Client</p>
+<p class="text-brand-dark/70" id="uc-client">Quand peut-on planifier l'installation ? J'ai besoin de mes agents pour lundi.</p>
+</div>
+</div>
+<div class="flex gap-4 justify-end items-end relative">
+<div class="bg-brand-dark text-white rounded-xl p-6 text-sm shadow-lg max-w-[85%] relative">
+<p class="font-bold mb-2 text-[10px] uppercase tracking-widest opacity-60">InstallHermes</p>
+<p class="leading-relaxed" id="uc-response">Installation confirmée pour vendredi. Vos agents seront opérationnels dès lundi matin avec documentation complète.</p>
+<!-- Tail for bubble -->
+<div class="absolute -right-2 bottom-4 w-4 h-4 bg-brand-dark rotate-45"></div>
+</div>
+<div class="w-10 h-10 rounded-full bg-brand-dark flex-shrink-0 relative z-10 border-2 border-white overflow-hidden flex items-center justify-center">
+<div class="w-full h-full bg-brand-dark"></div>
+</div>
+</div>
+<!-- Tags -->
+<div class="flex flex-wrap gap-2 pt-6" id="uc-tags">
+<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Installation confirmée</span>
+<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">48h garanties</span>
+<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Support inclus</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Use Cases Section -->
+
+<!-- BEGIN: Works With Everything -->
+<section class="px-6 py-16 md:py-32 bg-brand-bg">
+<div class="max-w-6xl mx-auto text-center">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brand-dark/40"data-i18n="works_title" data-i18n="works_title">Fonctionne avec toutes vos app</span>
+<h2 class="text-3xl md:text-4xl font-serif mt-4 mb-12"data-i18n="works_sub" data-i18n="works_sub">Oui, toutes.</h2>
+<div class="flex flex-wrap justify-center gap-4 mb-8">
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/whatsapp.svg" alt="WhatsApp" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">WhatsApp</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/telegram.svg" alt="Telegram" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Telegram</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/discord.svg" alt="Discord" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Discord</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/slack.svg" alt="Slack" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Slack</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/signal.svg" alt="Signal" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Signal</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/apple.svg" alt="iMessage" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">iMessage</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/claude.svg" alt="Claude" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Claude</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/openai.svg" alt="GPT" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">GPT</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/spotify.svg" alt="Spotify" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Spotify</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/philips-hue.svg" alt="Hue" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Hue</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/obsidian.svg" alt="Obsidian" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Obsidian</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/x.svg" alt="X" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Twitter</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="navigateurblack.png" alt="Browser" class="w-4 h-4">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Browser</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="gmailblack.png" alt="Gmail" class="w-4 h-4">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">Gmail</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white border border-brand-border rounded-full">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/github.svg" alt="GitHub" class="w-4 h-4" onerror="this.style.display='none'">
+<span class="text-xs font-bold uppercase tracking-widest text-brand-dark/70">GitHub</span>
+</div>
+</div>
+<p class="text-sm text-brand-dark/40 mt-2"data-i18n="outils_dispo">+ 50 outils supplémentaires disponibles</p>
+</div>
+</section>
+<!-- END: Works With Everything -->
+
+<!-- BEGIN: Testimonials -->
+<section class="px-6 py-16 md:py-32 bg-brand-bg">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-20">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brand-dark/40"data-i18n="temoignages" data-i18n="temoignages">Témoignages</span>
+<h2 class="text-5xl md:text-6xl font-serif mt-6 mb-6"data-i18n="temoignages_title" data-i18n="temoignages_title">Ce que disent nos clients</h2>
+<p class="text-brand-dark/60 max-w-xl mx-auto">Des installations réussies, des agents opérationnels, zéro complication.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+<!-- Testimonial 1 -->
+<div class="bg-white border border-brand-border p-10 rounded-2xl">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-14 h-14 rounded-full bg-gray-200 flex items-center justify-center text-brand-dark font-bold">ML</div>
+<div>
+<p class="font-bold text-sm">Marc L.</p>
+<p class="text-[10px] font-bold tracking-widest text-brand-dark/50 uppercase mt-1">CEO, Startup FinTech</p>
+</div>
+</div>
+<p class="italic text-brand-dark/80 text-lg leading-relaxed">"InstallHermes a configuré notre agent en 36h. Le bot gère maintenant nos emails support et nos réunions. Gain de temps énorme."</p>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white border border-brand-border p-10 rounded-2xl">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-14 h-14 rounded-full bg-gray-200 flex items-center justify-center text-brand-dark font-bold">SB</div>
+<div>
+<p class="font-bold text-sm">Sophie B.</p>
+<p class="text-[10px] font-bold tracking-widest text-brand-dark/50 uppercase mt-1">Directrice, Agence Marketing</p>
+</div>
+</div>
+<p class="italic text-brand-dark/80 text-lg leading-relaxed">"J'avais peur que ce soit technique. L'équipe a tout fait, j'ai juste suivi la formation de 30min. Mon agent tweete et répond aux DMs tout seul."</p>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white border border-brand-border p-10 rounded-2xl">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-14 h-14 rounded-full bg-gray-200 flex items-center justify-center text-brand-dark font-bold">JD</div>
+<div>
+<p class="font-bold text-sm">Julien D.</p>
+<p class="text-[10px] font-bold tracking-widest text-brand-dark/50 uppercase mt-1">Fondateur, E-commerce</p>
+</div>
+</div>
+<p class="italic text-brand-dark/80 text-lg leading-relaxed">"Le Mac Mini dédié est un game changer. Latence ultra faible, confidentialité totale. L'investissement est rentabilisé en 2 mois."</p>
+</div>
+<!-- Testimonial 4 -->
+<div class="bg-white border border-brand-border p-10 rounded-2xl">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-14 h-14 rounded-full bg-gray-200 flex items-center justify-center text-brand-dark font-bold">AC</div>
+<div>
+<p class="font-bold text-sm">Alice C.</p>
+<p class="text-[10px] font-bold tracking-widest text-brand-dark/50 uppercase mt-1">CTO, SaaS B2B</p>
+</div>
+</div>
+<p class="italic text-brand-dark/80 text-lg leading-relaxed">"Support réactif, documentation claire. Quand j'ai eu une question à J+15, ils ont répondu en 10min. Service premium."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Testimonials -->
+
+<!-- BEGIN: Cost Comparison -->
+<section class="px-6 py-16 md:py-32 bg-brand-bg w-full">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-20">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brand-dark/40"data-i18n="comparaison" data-i18n="comparaison">Comparaison</span>
+<h2 class="text-5xl md:text-6xl font-serif mt-6 mb-8"data-i18n="comparaison_title" data-i18n="comparaison_title">Moins cher qu'un développeur.</h2>
+<p class="text-brand-dark/60 max-w-3xl mx-auto leading-relaxed"data-i18n="comparaison_desc">Un développeur full-time coûte salaire, charges, recrutement et formation. Notre installation Hermes Agent est un investissement unique.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-4xl mx-auto">
+<!-- Traditional Hire -->
+<div class="p-12 border border-brand-border rounded-2xl bg-white">
+<span class="text-[10px] font-bold uppercase tracking-widest text-brand-dark/40"data-i18n="developpeur" data-i18n="developpeur">Développeur Full-Time</span>
+<div class="mt-8 mb-10">
+<p class="text-5xl font-serif">65 000€ <span class="text-xl text-brand-dark/50 font-sans font-normal ml-1"data-i18n="par_an">/an</span></p>
+</div>
+<ul class="space-y-5 text-sm font-medium text-brand-dark/60">
+<li class="flex items-center gap-2">— 55 000€ salaire brut</li>
+<li class="flex items-center gap-2">— 15 000€ charges</li>
+<li class="flex items-center gap-2">— 3-6 mois de recrutement</li>
+<li class="flex items-center gap-2">— Congés, arrêts maladie</li>
+<li class="flex items-center gap-2">— Temps de formation</li>
+</ul>
+</div>
+<!-- AI Operator -->
+<div class="p-12 bg-white border border-brand-border rounded-2xl shadow-xl relative overflow-hidden flex flex-col justify-between">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-brand-dark/40"data-i18n="via_agent_dedie" data-i18n="via_agent_dedie">VIA UN AGENT DÉDIÉ</span>
+<div class="mt-8 mb-10">
+<div class="flex items-baseline">
+<p class="text-5xl font-serif">4000~6000€</p>
+</div>
+<p class="text-[10px] font-bold tracking-widest text-brand-dark/30 mt-2 uppercase">En fonction de votre choix de solution.</p>
+</div>
+<ul class="space-y-5 text-sm font-bold">
+<li class="flex items-center gap-3 text-green-700">✓ Fonctionne 24h/24, 7j/7, sans interruption</li>
+<li class="flex items-center gap-3 text-green-700">✓ Installé en 24h</li>
+<li class="flex items-center gap-3 text-green-700">✓ Plus de 250 intégrations incluses</li>
+<li class="flex items-center gap-3 text-green-700">✓ Pas de charges supplémentaires</li>
+<li class="flex items-center gap-3 text-green-700">✓ Ne démissionne jamais, ne se met jamais en arrêt maladie</li>
+</ul>
+</div>
+</div>
+</div>
+<p class="text-center mt-16 text-[10px] font-bold tracking-[0.2em] text-brand-dark/40 uppercase"data-i18n="economisez_94" data-i18n="economisez_94">Économisez ~94% sur la première année.</p>
+</div>
+</section>
+<!-- END: Cost Comparison -->
+
+<!-- BEGIN: Pricing Section -->
+<section class="px-6 py-16 md:py-32 bg-brand-bg" id="pricing">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-serif mb-4"data-i18n="pricing_title" data-i18n="pricing_title">Simple, Transparent</h2>
+<p class="text-brand-dark/60 text-sm max-w-2xl mx-auto">
+ Installation complète en 48h avec support dédié.<br class="hidden md:block"/>
+ Chaque offre inclut la configuration, les agents et la formation.<br class="hidden md:block"/>
+ Pas de frais mensuels, paiement unique.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+<!-- Card: Remote -->
+<div class="bg-white rounded-2xl p-8 border border-brand-border flex flex-col shadow-sm">
+<div class="mb-6">
+<span class="text-xs font-semibold text-brand-dark/40 uppercase tracking-widest">Installation</span>
+<h3 class="text-xl font-bold mt-2"data-i18n="remote_vps" data-i18n="remote_vps">Remote VPS</h3>
+<p class="text-brand-dark/50 text-xs mt-1"data-i18n="remote_desc" data-i18n="remote_desc">Sur votre serveur cloud/p>
+</div>
+<div class="mb-6">
+<div class="flex items-baseline">
+<span class="text-3xl font-bold">4,000€</span>
+<span class="text-brand-dark/40 text-sm ml-1"data-i18n="prix_ht">HT</span>
+</div>
+<p class="text-brand-dark/50 text-xs font-medium mt-1"data-i18n="paiement_unique" data-i18n="paiement_unique">Paiement unique</p>
+</div>
+<ul class="space-y-4 mb-10 flex-grow text-xs text-brand-dark/60">
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<spandata-i18n="config_op" data-i18n="config_op">Configuration Hermes Agent</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>1 agent</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<spandata-i18n="skills_essentiels" data-i18n="skills_essentiels">Skills essentiels</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<spandata-i18n="support_30j" data-i18n="support_30j">Support 30 jours</span>
+</li>
+</ul>
+<a href="https://cal.com/installhermes/15min" class="w-full bg-brand-dark text-white py-3 rounded-lg font-medium mt-auto text-center block">Réserver</a>
+</div>
+<!-- Card: Mac Mini (Most Popular) -->
+<div class="bg-white rounded-2xl p-8 border-2 border-brand-accent flex flex-col shadow-lg relative">
+<div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white px-4 py-1 border border-brand-accent rounded-full">
+<span class="text-[10px] font-bold uppercase tracking-widest text-brand-accent">Recommandé</span>
+</div>
+<div class="mb-6 mt-2">
+<h3 class="text-xl font-bold mt-2"data-i18n="mac_mini" data-i18n="mac_mini">Mac Mini Dédié</h3>
+<p class="text-brand-dark/50 text-xs mt-1"data-i18n="mac_desc" data-i18n="mac_desc">L'expérience Hermes Agent ultime</p>
+</div>
+<div class="mb-6">
+<div class="flex items-baseline">
+<span class="text-3xl font-bold">6,000€</span>
+<span class="text-brand-dark/40 text-sm ml-1"data-i18n="prix_ht">HT</span>
+</div>
+<p class="text-brand-dark/50 text-xs font-medium mt-1"data-i18n="mac_inclus" data-i18n="mac_inclus">Mac Mini inclus</p>
+</div>
+<ul class="space-y-4 mb-10 flex-grow text-xs text-brand-dark/60">
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<spandata-i18n="mac_mini_dedie" data-i18n="mac_mini_dedie">Mac Mini dédié</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>1 agent</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<spandata-i18n="tous_skills" data-i18n="tous_skills">Tous les skills</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<spandata-i18n="support_90j" data-i18n="support_90j">Support 90 jours</span>
+</li>
+</ul>
+<a href="https://cal.com/installhermes/15min" class="w-full bg-brand-dark text-white py-3 rounded-lg font-medium mt-auto text-center block">Réserver</a>
+</div>
+<!-- Card: Sur Mesure -->
+<div class="bg-white rounded-2xl p-8 border border-brand-border flex flex-col shadow-sm">
+<div class="mb-6">
+<span class="text-xs font-semibold text-brand-dark/40 uppercase tracking-widest">Custom</span>
+<h3 class="text-xl font-bold mt-2"data-i18n="sur_mesure" data-i18n="sur_mesure">Sur Mesure</h3>
+<p class="text-brand-dark/50 text-xs mt-1"data-i18n="grand_comptes" data-i18n="grand_comptes">Pour grands comptes</p>
+</div>
+<div class="mb-6">
+<div class="flex items-baseline">
+<span class="text-3xl font-bold">Devis</span>
+</div>
+<p class="text-brand-dark/50 text-xs font-medium mt-1">Édité sous 24h</p>
+</div>
+<ul class="space-y-4 mb-10 flex-grow text-xs text-brand-dark/60">
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>Multi-serveurs</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>Intégrations sur mesure</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>Formation dédiée</span>
+</li>
+<li class="flex items-start">
+<svg class="w-4 h-4 text-brand-accent mt-0.5 mr-3 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>Support prioritaire</span>
+</li>
+</ul>
+<button class="w-full bg-white border border-brand-dark text-brand-dark py-3 rounded-lg font-medium mt-auto hover:bg-brand-dark hover:text-white transition-colors"data-i18n="demander_devis" data-i18n="demander_devis">Demander un devis</button>
+</div>
+</div>
+<p class="text-center mt-6 text-[10px] font-bold">
+<span class="bg-brand-accent/10 text-brand-accent px-4 py-1.5 rounded-full"data-i18n="badge_agent" data-i18n="badge_agent">+1500€ supplémentaire par agent dédié</span>
+</p>
+<p class="text-center mt-4 text-[10px] text-brand-dark/40 font-medium">
+ Tous les prix sont hors taxes. Installation en 48h garantie.
+</p>
+</section>
+<!-- END: Pricing Section -->
+
+<!-- BEGIN: FAQ Section -->
+<section class="px-6 py-16 md:py-32 bg-white" id="faq">
+<div class="max-w-4xl mx-auto">
+<span class="text-xs uppercase tracking-widest font-bold opacity-40 block mb-4">FAQ</span>
+<h2 class="text-4xl md:text-5xl mb-6 font-serif"data-i18n="faq_title" data-i18n="faq_title">Questions fréquentes</h2>
+<p class="opacity-60 mb-16"data-i18n="faq_sub">Tout ce que vous devez savoir avant de réserver.</p>
+<div class="border-t border-brand-border">
+<!-- FAQ Item 1 -->
+<div class="accordion-item border-b border-brand-border">
+<div class="accordion-header py-6 flex justify-between items-center cursor-pointer hover:opacity-70 group transition-opacity">
+<span class="text-lg font-medium"data-i18n="faq_q1" data-i18n="faq_q1">Qu'est-ce qui est inclus dans l'installation ?</span>
+<span class="text-2xl opacity-40 transition-transform group-hover:rotate-45">+</span>
+</div>
+<div class="accordion-content hidden pb-6">
+<p class="text-brand-dark/70 leading-relaxed">Tout dépend de la solution choisie. Dans tous les cas, vous repartez avec un agent IA dédié, configuré sur mesure pour votre entreprise, déployé sur le support de votre choix (Remote VPS ou Mac Mini).</p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="accordion-item border-b border-brand-border">
+<div class="accordion-header py-6 flex justify-between items-center cursor-pointer hover:opacity-70 group transition-opacity">
+<span class="text-lg font-medium"data-i18n="faq_q2" data-i18n="faq_q2">Combien de temps prend l'installation ?</span>
+<span class="text-2xl opacity-40 transition-transform group-hover:rotate-45">+</span>
+</div>
+<div class="accordion-content hidden pb-6">
+<p class="text-brand-dark/70 leading-relaxed">Nous nous déplaçons chez vous ou visio, analysons votre entreprise, vos workflows et votre contexte métier. Nous créons ensuite l'agent IA le plus adapté à vos besoins et vous formons à son utilisation. Comptez environ 48h pour la mise en place complète.</p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="accordion-item border-b border-brand-border">
+<div class="accordion-header py-6 flex justify-between items-center cursor-pointer hover:opacity-70 group transition-opacity">
+<span class="text-lg font-medium"data-i18n="faq_q3" data-i18n="faq_q3">Puis-je ajouter des agents après l'installation ?</span>
+<span class="text-2xl opacity-40 transition-transform group-hover:rotate-45">+</span>
+</div>
+<div class="accordion-content hidden pb-6">
+<p class="text-brand-dark/70 leading-relaxed">Absolument. 70% de nos clients commandent un deuxième agent dès le premier mois d'utilisation. Chaque agent supplémentaire est facturé 1 500€ et est dédié à un nouveau cas d'usage ou département.</p>
+</div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="accordion-item border-b border-brand-border">
+<div class="accordion-header py-6 flex justify-between items-center cursor-pointer hover:opacity-70 group transition-opacity">
+<span class="text-lg font-medium"data-i18n="faq_q4" data-i18n="faq_q4">Quelle est la différence entre Remote et Mac Mini ?</span>
+<span class="text-2xl opacity-40 transition-transform group-hover:rotate-45">+</span>
+</div>
+<div class="accordion-content hidden pb-6">
+<p class="text-brand-dark/70 leading-relaxed">Avec <strongdata-i18n="remote_vps" data-i18n="remote_vps">Remote VPS</strong>, votre agent est hébergé sur nos serveurs cloud — c'est nous qui gérons l'infrastructure. Avec <strong>Mac Mini</strong>, nous nous déplaçons chez vous, installons et configurons un serveur dédié sur place. Vous hébergez vous-même votre IA, ce qui peut être préférable pour des raisons de confidentialité ou de contrôle.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: FAQ Section -->
+
+<!-- BEGIN: CTA Section -->
+<section class="py-32 px-6 bg-brand-bg text-center">
+<div class="max-w-4xl mx-auto">
+<span class="text-xs uppercase tracking-widest font-bold opacity-40 block mb-6">DÉPLOIEMENT RAPIDE</span>
+<h2 class="text-5xl md:text-7xl mb-8 font-serif"data-i18n="cta_title" data-i18n="cta_title">Prêt à automatiser ?</h2>
+<p class="text-xl opacity-60 mb-12">Votre agent Hermes Agent opérationnel en 48h. Réservez votre créneau maintenant.</p>
+<div class="flex flex-wrap justify-center gap-4">
+<a href="https://cal.com/installhermes/15min" class="bg-brand-dark text-white px-10 py-4 rounded-full text-lg font-medium text-center block">Réserver un meeting →</a>
+<button class="border border-brand-border px-10 py-4 rounded-full text-lg font-medium hover:bg-white transition-colors">En savoir plus</button>
+</div>
+</div>
+</section>
+<!-- END: CTA Section -->
+
+<script>
+function typeText(element, text, speed, callback) {
+  let i = 0;
+  element.textContent = '';
+  function type() {
+    if (i < text.length) {
+      element.textContent += text.charAt(i);
+      i++;
+      setTimeout(type, speed);
+    } else if (callback) {
+      callback();
+    }
+  }
+  type();
+}
+
+let chatAnimationId = 0;
+
+function runChatAnimation() {
+  // Stop any running animation first
+  chatAnimationId++;
+  const myAnimationId = chatAnimationId;
+  
+  const msgDavid = document.getElementById('msg-david');
+  const typingDavid = document.getElementById('typing-david');
+  const textDavid = document.getElementById('text-david');
+  const msgSarah = document.getElementById('msg-sarah');
+  const typingSarah = document.getElementById('typing-sarah');
+  const textSarah = document.getElementById('text-sarah');
+  
+  // Reset all states immediately
+  textDavid.textContent = '';
+  textSarah.textContent = '';
+  msgDavid.style.display = 'none';
+  msgSarah.style.display = 'none';
+  typingDavid.style.display = 'flex';
+  typingSarah.style.display = 'none';
+  
+  const davidText = translations[currentLang]?.david_msg || "Les tarifs ont-ils changé, et puis-je prendre rendez-vous pour un appel de configuration cette semaine ?";
+  const sarahText = translations[currentLang]?.sarah_msg || "Oui les tarifs ont changé ! (je vous les envoie par mail), est-ce que Mercredi 14h vous conviendrait ?";
+  
+  // Reset
+  msgDavid.style.display = 'none';
+  msgSarah.style.display = 'none';
+  typingDavid.style.display = 'flex';
+  typingSarah.style.display = 'none';
+  textDavid.textContent = '';
+  textSarah.textContent = '';
+  
+  // Step 1: David typing (2s)
+  setTimeout(() => {
+    typingDavid.style.display = 'none';
+    msgDavid.style.display = 'flex';
+    // Type David's message (speed = 30ms per char for ~2s total)
+    typeText(textDavid, davidText, 30, () => {
+      // Step 2: Sarah typing (after David finishes + small delay)
+      setTimeout(() => {
+        typingSarah.style.display = 'flex';
+        // Sarah types for 3 seconds
+        setTimeout(() => {
+          typingSarah.style.display = 'none';
+          msgSarah.style.display = 'flex';
+          // Type Sarah's message (speed = 50ms per char for ~3s total)
+          typeText(textSarah, sarahText, 50, () => {
+            // Wait 5 seconds then loop (only if same animation)
+            setTimeout(() => {
+              if (chatAnimationId === myAnimationId) runChatAnimation();
+            }, 5000);
+          });
+        }, 3000);
+      }, 500);
+    });
+  }, 2000);
+}
+
+// Start animation when page loads
+document.addEventListener('DOMContentLoaded', () => {
+  runChatAnimation();
+  runToolsAnimation();
+  runBilanAnimation();
+  
+  // Use Cases tabs
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const ucBadge = document.getElementById('uc-badge');
+  const ucTitle = document.getElementById('uc-title');
+  const ucInclus = document.getElementById('uc-inclus');
+  const ucOptions = document.getElementById('uc-options');
+  const ucClient = document.getElementById('uc-client');
+  const ucResponse = document.getElementById('uc-response');
+  const ucTags = document.getElementById('uc-tags');
+  
+  const tabContent = {
+    installation: {
+      badge: 'Support',
+      title: 'Agent Support 24/7.',
+      inclus: '<li>Répond aux tickets clients</li><li>Consultes les commandes</li><li>Envoie vers l\'équipe si besoin</li>',
+      options: 'Shopify / Hubspot / Salesforce et +',
+      client: 'J\'ai un problème avec ma commande, elle a été envoyée avec une couleur différente de celle que j\'avais choisie.',
+      response: 'Je comprends votre frustration. Je vais vérifier votre commande et vous envoyer un email avec les options de retour dans les prochaines minutes.',
+      tags: '<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Problème résolu</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Email envoyé</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Client satisfait</span>'
+    },
+    configuration: {
+      badge: 'Manager',
+      title: 'Agent Manager.',
+      inclus: '<li>Coordonne les projets</li><li>Suivi des deadlines</li><li>Affecte les tâches à l\'équipe</li>',
+      options: 'Intégration Notion, Linear, Slack',
+      client: 'Peux-tu vérifier où en est le projet Décathlon et me faire un récapitulatif pour la réunion de demain ?',
+      response: 'Le projet Décathlon est à 75%. La landing page est terminée, il reste le formulaire de contact à intégrer pour vendredi, j\'envoie un message à Mathieu via Slack et je note le recap pour demain.',
+      tags: '<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Projet à jour</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Récap prêt</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Tâche envoyée au dev</span>'
+    },
+    deploiement: {
+      badge: 'Immobilier',
+      title: 'Agent Immobilier.',
+      inclus: '<li>Qualifie les leads</li><li>Planifie les visites</li><li>Envoie la documentation</li>',
+      options: 'CRM intégré (HubSpot, Pipedrive) + Google Calendar',
+      client: 'Bonjour, je suis intéressé par l\'appartement rue de la Paix. Est-il toujours disponible pour une visite ce samedi ?',
+      response: 'Oui, l\'appartement est toujours disponible ! Je vous propose 3 créneaux samedi : 10h, 14h ou 16h. Lequel vous convient ?',
+      tags: '<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Lead qualifié</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Visite planifiée</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Documentation envoyée</span>'
+    },
+    support: {
+      badge: 'Dev',
+      title: 'Agent Développeur.',
+      inclus: '<li>Génère du code</li><li>Review les PR</li><li>Écrit les tests</li>',
+      options: 'GitHub, GitLab, Jira intégré',
+      client: 'J\'ai besoin d\'un composant React qui affiche un graphique de analytics avec des données mock.',
+      response: 'Je vous ai créé le composant avec Recharts. Il inclut un loader, des tooltips et est responsive. Les données mock sont dans un fichier séparé.',
+      tags: '<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Code généré</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Tests inclus</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">PR créée</span>'
+    },
+    formation: {
+      badge: 'Graphiste',
+      title: 'Agent Graphiste.',
+      inclus: '<li>Génère des visuels</li><li>Adapte les formats</li><li>Crée des variations</li>',
+      options: 'Canva, Figma, Midjourney, Stitch',
+      client: 'J\'ai besoin d\'une bannière pour Instagram et aussi une version carrée pour LinkedIn. L\'annonce est pour un nouveau produit tech.',
+      response: 'Voici 3 propositions de bannières pour votre produit tech. La version Instagram (1080x1350) et LinkedIn (1200x627) sont prêtes. Les fichiers sources sont dans le drive.',
+      tags: '<span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">3 variations</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Formats multiples</span><span class="px-3 py-1 bg-white border border-brand-border rounded-full text-[9px] font-bold uppercase tracking-widest text-brand-dark/60">Drive sync</span>'
+    }
+  };
+  
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const tab = btn.dataset.tab;
+      const data = tabContent[tab];
+      
+      // Update buttons
+      tabBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      
+      // Update content with animation
+      ucBadge.style.opacity = 0;
+      ucTitle.style.opacity = 0;
+      ucInclus.style.opacity = 0;
+      ucOptions.style.opacity = 0;
+      ucClient.style.opacity = 0;
+      ucResponse.style.opacity = 0;
+      ucTags.style.opacity = 0;
+      
+      setTimeout(() => {
+        ucBadge.textContent = data.badge;
+        ucTitle.textContent = data.title;
+        ucInclus.innerHTML = data.inclus;
+        ucOptions.textContent = data.options;
+        ucClient.textContent = data.client;
+        ucResponse.textContent = data.response;
+        ucTags.innerHTML = data.tags;
+        
+        ucBadge.style.opacity = 1;
+        ucTitle.style.opacity = 1;
+        ucInclus.style.opacity = 1;
+        ucOptions.style.opacity = 1;
+        ucClient.style.opacity = 1;
+        ucResponse.style.opacity = 1;
+        ucTags.style.opacity = 1;
+      }, 150);
+    });
+  });
+  
+  // Add transition styles
+  [ucBadge, ucTitle, ucInclus, ucOptions, ucClient, ucResponse, ucTags].forEach(el => {
+    el.style.transition = 'opacity 0.15s ease';
+  });
+});
+
+// Animation des outils (étape par étape)
+let toolsAnimationId = 0;
+
+function runToolsAnimation() {
+  toolsAnimationId++;
+  const myId = toolsAnimationId;
+  const leftSpinner = document.getElementById('left-spinner');
+  const leftCard = document.getElementById('left-card');
+  const leftTitle = document.getElementById('left-title');
+  const leftDesc = document.getElementById('left-desc');
+  const tools = ['gmail', 'hubspot', 'calendar', 'browser'];
+  const loadingTime = 4000;
+  const checkTime = 2000;
+  const finalPause = 6000;
+  
+  // Contenu pour chaque étape (depuis traductions)
+  const t = translations[currentLang] || {};
+  const stepContent = {
+    gmail: {
+      title: t.tools_step1_title || 'Lis le mail et comprends le contexte',
+      desc: t.tools_step1_desc || 'Consulte l\'historique des mails de ce client pour comprendre plus en détail'
+    },
+    hubspot: {
+      title: t.tools_step2_title || 'Consulte la fiche client',
+      desc: t.tools_step2_desc || 'Fouille dans HubSpot et trouve la fiche client, comprends le contexte pour apporter la meilleure réponse'
+    },
+    calendar: {
+      title: t.tools_step3_title || 'Vérifie les disponibilités',
+      desc: t.tools_step3_desc || 'Parcourt le calendrier pour trouver le meilleur créneau et propose des horaires'
+    },
+    browser: {
+      title: t.tools_step4_title || 'Réserve le créneau',
+      desc: t.tools_step4_desc || 'Navigue sur le site de réservation et finalise la prise de rendez-vous'
+    }
+  };
+  
+  // Reset
+  leftSpinner.style.display = 'block';
+  leftSpinner.innerHTML = '';
+  leftSpinner.className = 'w-4 h-4 border-2 border-brand-dark/20 border-t-brand-dark rounded-full animate-spin';
+  leftCard.classList.remove('bg-green-50');
+  // Reset contenu initial
+  leftTitle.textContent = stepContent.gmail.title;
+  leftDesc.textContent = stepContent.gmail.desc;
+  // Update "En direct" label
+  const enDirectLabel = document.querySelector('#left-card [data-i18n="en_direct"]');
+  if (enDirectLabel) enDirectLabel.textContent = t.en_direct || 'En direct';
+  // Update tool labels
+  const toolLabels = {
+    gmail: document.querySelector('#card-gmail [data-i18n="tool_gmail"]'),
+    hubspot: document.querySelector('#card-hubspot [data-i18n="tool_hubspot"]'),
+    calendar: document.querySelector('#card-calendar [data-i18n="tool_calendar"]'),
+    browser: document.querySelector('#card-browser [data-i18n="tool_browser"]')
+  };
+  tools.forEach(tool => {
+    const status = document.getElementById(`status-${tool}`);
+    status.innerHTML = '';
+    status.className = 'w-4 h-4 flex items-center justify-center';
+  });
+  
+  function animateTool(index) {
+    if (index >= tools.length) {
+      // Toutes les cartes sont terminées - spinner devient checkmark
+      leftSpinner.className = 'w-4 h-4';
+      leftSpinner.innerHTML = '<svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>';
+      // Attendre 6s puis restart
+      setTimeout(runToolsAnimation, finalPause);
+      return;
+    }
+    
+    const tool = tools[index];
+    const status = document.getElementById(`status-${tool}`);
+    const card = document.getElementById(`card-${tool}`);
+    
+    // Changer le contenu de la carte de gauche au début de chaque tâche
+    const nextStep = stepContent[tool];
+    leftTitle.classList.remove('animate-fade-slide');
+    leftDesc.classList.remove('animate-fade-slide');
+    void leftTitle.offsetWidth; // Force reflow
+    leftTitle.textContent = nextStep.title;
+    leftDesc.textContent = nextStep.desc;
+    leftTitle.classList.add('animate-fade-slide');
+    leftDesc.classList.add('animate-fade-slide');
+    
+    // Loading (4s)
+    status.innerHTML = '<div class="w-4 h-4 border-2 border-brand-dark/20 border-t-brand-dark rounded-full animate-spin"></div>';
+    
+    setTimeout(() => {
+      // Checkmark (2s)
+      status.innerHTML = '<svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>';
+      
+      // Si dernière tâche (navigateur), spinner gauche devient checkmark instantanément
+      if (index === tools.length - 1) {
+        leftSpinner.className = 'w-4 h-4';
+        leftSpinner.innerHTML = '<svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>';
+      }
+      
+      setTimeout(() => {
+        animateTool(index + 1);
+      }, checkTime);
+    }, loadingTime);
+  }
+  
+  // Démarrer avec Gmail
+  animateTool(0);
+}
+
+// Animation Bilan du matin (03 SUIVI)
+function runBilanAnimation() {
+  const bilanLeftTitle = document.getElementById('bilan-left-title');
+  const bilans = ['bilan-1', 'bilan-2', 'bilan-3'];
+  const finalPause = 4000;
+  
+  // Contenu dynamique pour la gauche pendant chaque bilan (change au START du loading)
+  const bilanContent = {
+    'bilan-1': null,
+    'bilan-2': "J'envoie les réponses que je peux envoyer dès maintenant.",
+    'bilan-3': 'Le rapport du matin est prêt'
+  };
+  
+  // Reset
+  bilanLeftTitle.textContent = 'Je passe en revue les fils de discussion qui ne peuvent pas attendre demain matin.';
+  bilans.forEach(id => {
+    const status = document.getElementById(`status-${id}`);
+    status.innerHTML = '';
+    status.className = 'w-4 h-4 flex-shrink-0 mt-0.5';
+  });
+  
+  function animateBilan(index) {
+    if (index >= bilans.length) {
+      // Toutes les bilans terminées, attendre 4s puis restart
+      setTimeout(runBilanAnimation, finalPause);
+      return;
+    }
+    
+    const bilanId = bilans[index];
+    const status = document.getElementById(`status-${bilanId}`);
+    
+    // Loading (2s)
+    status.innerHTML = '<div class="w-4 h-4 border-2 border-brand-dark/20 border-t-brand-dark rounded-full animate-spin"></div>';
+    
+    // Changer le contenu de gauche quand le loading commence
+    const content = bilanContent[bilanId];
+    if (content) {
+      bilanLeftTitle.classList.remove('animate-fade-slide');
+      void bilanLeftTitle.offsetWidth;
+      bilanLeftTitle.textContent = content;
+      bilanLeftTitle.classList.add('animate-fade-slide');
+    }
+    
+    setTimeout(() => {
+      // Checkmark
+      status.innerHTML = '<svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>';
+      
+      setTimeout(() => {
+        animateBilan(index + 1);
+      }, 2000);
+    }, 2000);
+  }
+  
+  // Démarrer avec le premier bilan
+  animateBilan(0);
+}
+
+
+</script>
+
+<!-- BEGIN: Footer -->
+<footer class="py-12 px-6 bg-brand-bg border-t border-brand-border">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-8 text-xs font-bold opacity-40 uppercase tracking-widest">
+<span data-i18n="footer_text">Ce site a entièrement été fait par un agent Hermes Agent</span>
+</div>
+<div class="flex items-center gap-4 opacity-40 text-xs font-bold">
+<span>© 2026 InstallHermes</span>
+<div class="flex gap-2">
+<a class="hover:text-brand-dark" href="#">X</a>
+<a class="hover:text-brand-dark" href="#">LinkedIn</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+
+<script>
+const translations = {
+  fr: {
+    placeholder_email: "Votre email",
+    btn_reserver: "Réserver",
+    hero_title: "Nous configurons votre agent Hermes Agent chez vous en 48h.",
+    economie_annuel: "d'économie annuel",
+    economie_desc: "C'est ce que vous allez économiser en automatisant vos tâches avec Hermes Agent.",
+    via_agent: "VIA UN AGENT SUR-MESURE",
+    offre_physique: "OFFRE PHYSIQUE",
+    offre_physique_icon: "",
+    founder_name: "Johra",
+    founder_title: "Fondateur, InstallHermes",
+    comment_ca_marche: "Comment ça marche",
+    hero_subtitle: "Il comprend le contexte, utilise vos outils et passe à l'action.",
+    hero_desc: "De la gestion du support au développement de votre entreprise, tout se gère au sein des systèmes que votre équipe utilise déjà.",
+    contexte_title: "Connaît le contexte.",
+    contexte_desc: "Votre agent comprends le contexte, lis votre documentation, analyse l'historique de discussion et agis pour que personne n'ait à se répéter.",
+    "01_contexte": "01 CONTEXTE",
+    "02_outils": "02 OUTILS",
+    "03_suivi": "03 SUIVI",
+    outils_title: "Travaille avec vos outils.",
+    outils_desc: "Il utilise directement votre boîte mail, votre CRM et l'agenda, ce qui lui permet de travailler directement là où se trouvent les informations.",
+    suivi_title: "Suit les instructions.",
+    suivi_desc: "Votre agent comprends vos instructions, les décompose en étapes et vous tiens informé de l'avancement à chaque étape.",
+    tag_client: "Client",
+    tag_memoire: "Mémoire",
+    tag_doc: "Documentation",
+    david_name: "David Gontrain",
+    sarah_name: "Sarah, Support",
+    sarah_emoji: "🦞",
+    david_msg: "Les tarifs ont-ils changé, et puis-je prendre rendez-vous pour un appel de configuration cette semaine ?",
+    sarah_msg: "Oui les tarifs ont changé ! (je vous les envoie par mail), est-ce que Mercredi 14h vous conviendrait ?",
+    cas_usage: "Cas d'usage",
+    cas_usage_desc: "Des agents Hermes Agent pour tous vos besoins.",
+    cas_usage_sub: "Commencez avec un agent, prouvez sa valeur rapidement, puis déployez-le sur tous vos workflows.",
+    temoignages: "Témoignages",
+    temoignages_title: "Ce que disent nos clients",
+    comparaison: "Comparaison",
+    comparaison_title: "Moins cher qu'un développeur.",
+    comparaison_desc: "Un développeur full-time coûte salaire, charges, recrutement et formation. Notre installation Hermes Agent est un investissement unique.",
+    developpeur: "Développeur Full-Time",
+    par_an: "/an",
+    salaire: "55 000€ salaire brut",
+    charges: "15 000€ charges",
+    recrutement: "3-6 mois de recrutement",
+    conges: "Congés, arrêts maladie",
+    formation: "Temps de formation",
+    via_agent_dedie: "VIA UN AGENT DÉDIÉ",
+    fonctione_24h: "Fonctionne 24h/24, 7j/7, sans interruption",
+    instale_24h: "Installé en 24h",
+    integrations: "Plus de 250 intégrations incluses",
+    pas_charges: "Pas de charges supplémentaires",
+    ne_demissionne: "Ne démissionne jamais, ne se met jamais en arrêt maladie",
+    economisez_94: "Économisez ~94% sur la première année.",
+    pricing_title: "Simple, Transparent",
+    pricing_desc1: "Installation complète en 48h avec support dédié.",
+    pricing_desc2: "Chaque offre inclut la configuration, les agents et la formation.",
+    pricing_desc3: "Pas de frais mensuels, paiement unique.",
+    remote_vps: "Remote VPS",
+    remote_desc: "Sur votre serveur cloud",
+    config_op: "Configuration Hermes Agent",
+    "1_agent": "1 agent",
+    skills_essentiels: "Skills essentiels",
+    support_30j: "Support 30 jours",
+    paiement_unique: "Paiement unique",
+    mac_mini: "Mac Mini Dédié",
+    mac_desc: "L'expérience Hermes Agent ultime",
+    mac_mini_dedie: "Mac Mini dédié",
+    tous_skills: "Tous les skills",
+    support_90j: "Support 90 jours",
+    mac_inclus: "Mac Mini inclus",
+    sur_mesure: "Sur Mesure",
+    grand_comptes: "Pour grands comptes",
+    demander_devis: "Demander un devis",
+    badge_agent: "+1500€ supplémentaire par agent dédié",
+    prix_ht: "HT",
+    prix_garantie: "Tous les prix sont hors taxes. Installation en 48h garantie.",
+    works_title: "Fonctionne avec toutes vos app",
+    works_sub: "Oui, toutes.",
+    outils_dispo: "+ 50 outils supplémentaires disponibles",
+    faq_title: "Questions fréquentes",
+    faq_sub: "Tout ce que vous devez savoir avant de réserver.",
+    faq_q1: "Qu'est-ce qui est inclus dans l'installation ?",
+    faq_q1_desc: "Tout dépend de la solution choisie. Dans tous les cas, vous repartez avec un agent IA dédié, configuré sur mesure pour votre entreprise, déployé sur le support de votre choix (Remote VPS ou Mac Mini).",
+    faq_q2: "Combien de temps prend l'installation ?",
+    faq_q2_desc: "Nous nous déplaçons chez vous ou visio, analysons votre entreprise, vos workflows et votre contexte métier. Nous créons ensuite l'agent IA le plus adapté à vos besoins et vous formons à son utilisation. Comptez environ 48h pour la mise en place complète.",
+    faq_q3: "Puis-je ajouter des agents après l'installation ?",
+    faq_q3_desc: "Absolument. 70% de nos clients commandent un deuxième agent dès le premier mois d'utilisation. Chaque agent supplémentaire est facturé 1 500€ et est dédié à un nouveau cas d'usage ou département.",
+    faq_q4: "Quelle est la différence entre Remote et Mac Mini ?",
+    faq_q4_desc1: "Avec Remote VPS, votre agent est hébergé sur nos serveurs cloud — c'est nous qui gérons l'infrastructure.",
+    faq_q4_desc2: "Avec Mac Mini, nous nous déplaçons chez vous, installons et configurons un serveur dédié sur place. Vous hébergez vous-même votre IA, ce qui peut être préférable pour des raisons de confidentialité ou de contrôle.",
+    cta_title: "Prêt à automatiser ?",
+    footer_text: "Ce site a entièrement été fait par un agent Hermes Agent",
+    nav_how: "Comment ça marche",
+    nav_usecases: "Cas d'usage",
+    nav_pricing: "Tarifs",
+    nav_faq: "FAQ",
+    btn_book: "Réserver",
+    david_msg: "Les tarifs ont-ils changé, et puis-je prendre rendez-vous pour un appel de configuration cette semaine ?",
+    sarah_msg: "Oui les tarifs ont changé ! (je vous les envoie par mail), est-ce que Mercredi 14h vous conviendrait ?",
+    en_direct: "En direct",
+    tools_step1_title: "Lis le mail et comprends le contexte",
+    tools_step1_desc: "Consulte l'historique des mails de ce client pour comprendre plus en détail",
+    tools_step2_title: "Consulte la fiche client",
+    tools_step2_desc: "Fouille dans HubSpot et trouve la fiche client, comprends le contexte pour apporter la meilleure réponse",
+    tools_step3_title: "Vérifie les disponibilités",
+    tools_step3_desc: "Parcourt le calendrier pour trouver le meilleur créneau et propose des horaires",
+    tools_step4_title: "Réserve le créneau",
+    tools_step4_desc: "Navigue sur le site de réservation et finalise la prise de rendez-vous",
+    tool_gmail: "Lis le mail",
+    tool_hubspot: "Consulte Hubspot",
+    tool_calendar: "Vérifie les dispos",
+    tool_browser: "Confirme le tout",
+    team_sleep: "Pendant que l'équipe dort",
+    morning_report: "Bilan du matin",
+    always_background: "Toujours en arrière-plan",
+  },
+  en: {
+    placeholder_email: "Your email",
+    btn_reserver: "Book",
+    hero_title: "We set up your Hermes Agent agent at your place in 48h.",
+    economie_annuel: "annual savings",
+    economie_desc: "This is what you will save by automating your tasks with Hermes Agent.",
+    via_agent: "VIA A CUSTOM AGENT",
+    offre_physique: "PHYSICAL OFFER",
+    offre_physique_icon: "PHYSICAL OFFER",
+    founder_name: "Johra",
+    founder_title: "Founder, InstallHermes",
+    comment_ca_marche: "How it works",
+    hero_subtitle: "It understands context, uses your tools and takes action.",
+    hero_desc: "From support management to growing your business, everything is managed within the systems your team already uses.",
+    contexte_title: "Knows context.",
+    contexte_desc: "Your agent understands context, reads your documentation, analyzes discussion history and acts so no one has to repeat themselves.",
+    "01_contexte": "01 CONTEXT",
+    "contexte_title": "Knows context.",
+    "contexte_desc": "Your agent understands context, reads your documentation, analyzes discussion history and acts so no one has to repeat themselves.",
+    "tag_client": "Client",
+    "tag_memoire": "Memory",
+    "tag_doc": "Documentation",
+    "david_name": "David Gontrain",
+    "sarah_name": "Sarah, Support",
+    "sarah_emoji": "🦞",
+    "david_msg": "Have the rates changed, and can I schedule a configuration call this week?",
+    "sarah_msg": "Yes the rates have changed! (I'm sending them to you by email), would Wednesday at 2pm work for you?",
+    "david_msg": "Les tarifs ont-ils changé, et puis-je prendre rendez-vous pour un appel de configuration cette semaine ?",
+    "sarah_msg": "Oui les tarifs ont changé ! (je vous les envoie par mail), est-ce que Mercredi 14h vous conviendrait ?",
+    "02_outils": "02 TOOLS",
+    "03_suivi": "03 TRACKING",
+    outils_title: "Works with your tools.",
+    outils_desc: "It directly uses your email, CRM and calendar, allowing it to work where the information is.",
+    suivi_title: "Follows instructions.",
+    suivi_desc: "Your agent understands your instructions, breaks them down into steps and keeps you informed at each stage.",
+    cas_usage: "Use cases",
+    cas_usage_desc: "Hermes Agent agents for all your needs.",
+    cas_usage_sub: "Start with one agent, prove its value quickly, then deploy it across all your workflows.",
+    temoignages: "Testimonials",
+    temoignages_title: "What our clients say",
+    comparaison: "Comparison",
+    comparaison_title: "Cheaper than a developer.",
+    comparaison_desc: "A full-time developer costs salary, charges, recruitment and training. Our Hermes Agent installation is a one-time investment.",
+    developpeur: "Full-Time Developer",
+    par_an: "/year",
+    salaire: "55,000€ gross salary",
+    charges: "15,000€ charges",
+    recrutement: "3-6 months recruitment",
+    conges: "Vacation, sick leave",
+    formation: "Training time",
+    via_agent_dedie: "VIA A DEDICATED AGENT",
+    economie_90: "annual savings",
+    economie_90_desc: "This is what you will save by automating your tasks with Hermes Agent.",
+    fonctione_24h: "Works 24/7, no interruption",
+    instale_24h: "Installed in 24h",
+    integrations: "250+ integrations included",
+    pas_charges: "No extra charges",
+    ne_demissionne: "Never quits, never calls in sick",
+    economisez_94: "Save ~94% on the first year.",
+    pricing_title: "Simple, Transparent",
+    pricing_desc1: "Complete installation in 48h with dedicated support.",
+    pricing_desc2: "Each offer includes configuration, agents and training.",
+    pricing_desc3: "No monthly fees, one-time payment.",
+    remote_vps: "Remote VPS",
+    remote_desc: "On your cloud server",
+    config_op: "Hermes Agent Configuration",
+    "1_agent": "1 agent",
+    skills_essentiels: "Essential skills",
+    support_30j: "30 days support",
+    paiement_unique: "One-time payment",
+    mac_mini: "Dedicated Mac Mini",
+    mac_desc: "The ultimate Hermes Agent experience",
+    mac_desc_italic: "Installation on dedicated Mac Mini. The ultimate Hermes Agent experience with minimal latency and total confidentiality.",
+    mac_mini_dedie: "Dedicated Mac Mini",
+    tous_skills: "All skills",
+    support_90j: "90 days support",
+    mac_inclus: "Mac Mini included",
+    sur_mesure: "Custom",
+    grand_comptes: "For enterprises",
+    demander_devis: "Request a quote",
+    badge_agent: "+1500€ per additional dedicated agent",
+    prix_ht: "excl. VAT",
+    prix_garantie: "All prices are excluding taxes. Installation in 48h guaranteed.",
+    works_title: "Works With Everything",
+    works_sub: "Yes, all of them.",
+    outils_dispo: "+ 50 additional tools available",
+    faq_title: "Frequently Asked Questions",
+    faq_sub: "Everything you need to know before booking.",
+    faq_q1: "What's included in the installation?",
+    faq_q1_desc: "It depends on the solution you choose. In any case, you leave with a dedicated AI agent, configured for your business, deployed on your chosen platform (Remote VPS or Mac Mini).",
+    faq_q2: "How long does the installation take?",
+    faq_q2_desc: "We come to you or via video call, analyze your business, workflows and context. We then create the AI agent best suited to your needs and train you to use it. Count on about 48h for complete setup.",
+    faq_q3: "Can I add agents after installation?",
+    faq_q3_desc: "Absolutely. 70% of our clients order a second agent within the first month of use. Each additional agent is billed at 1,500€ and is dedicated to a new use case or department.",
+    faq_q4: "What's the difference between Remote and Mac Mini?",
+    faq_q4_desc1: "With Remote VPS, your agent is hosted on our cloud servers — we manage the infrastructure.",
+    faq_q4_desc2: "With Mac Mini, we come to your place, install and configure a dedicated server on-site. You host your own AI, which may be preferable for confidentiality or control reasons.",
+    cta_title: "Ready to automate?",
+    footer_text: "This site was entirely made by an Hermes Agent agent",
+    nav_how: "How it works",
+    nav_usecases: "Use cases",
+    nav_pricing: "Pricing",
+    nav_faq: "Q&A",
+    btn_book: "Book",
+    david_msg: "Have the rates changed, and can I schedule a configuration call this week?",
+    sarah_msg: "Yes the rates have changed! (I'm sending them to you by email), would Wednesday at 2pm work for you?",
+    en_direct: "LIVE",
+    tools_step1_title: "Read the email and understand context",
+    tools_step1_desc: "Check the email history of this client to understand more in detail",
+    tools_step2_title: "Check the client file",
+    tools_step2_desc: "Dig through HubSpot and find the client file, understand the context to provide the best response",
+    tools_step3_title: "Check availability",
+    tools_step3_desc: "Browse the calendar to find the best slot and propose times",
+    tools_step4_title: "Book the slot",
+    tools_step4_desc: "Navigate to the booking site and finalize the appointment",
+    tool_gmail: "Read email",
+    tool_hubspot: "Check Hubspot",
+    tool_calendar: "Check availabilities",
+    tool_browser: "Confirm all",
+    team_sleep: "While the team sleeps",
+    morning_report: "Morning report",
+    always_background: "Always in background",
+  },
+};
+
+let currentLang = 'fr';
+
+document.addEventListener('DOMContentLoaded', () => {
+  const langToggle = document.getElementById('lang-toggle');
+  if (langToggle) {
+    langToggle.addEventListener('click', () => {
+      console.log('Lang toggle clicked');
+      currentLang = currentLang === 'fr' ? 'en' : 'fr';
+      langToggle.textContent = currentLang.toUpperCase();
+      document.documentElement.lang = currentLang;
+      applyTranslations();
+      console.log('Current lang:', currentLang);
+    });
+  } else {
+    console.log('Lang toggle not found');
+  }
+  
+  function applyTranslations() {
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (translations[currentLang] && translations[currentLang][key]) {
+        el.textContent = translations[currentLang][key];
+      }
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (translations[currentLang] && translations[currentLang][key]) {
+        el.placeholder = translations[currentLang][key];
+      }
+    });
+    // Update chat messages directly without animation
+    const textDavid = document.getElementById('text-david');
+    const textSarah = document.getElementById('text-sarah');
+    if (textDavid) textDavid.textContent = translations[currentLang]?.david_msg || '';
+    if (textSarah) textSarah.textContent = translations[currentLang]?.sarah_msg || '';
+  }
+  
+  // Hero email form
+  const heroEmail = document.getElementById('hero-email');
+  const heroBookBtn = document.getElementById('hero-book-btn');
+  
+  if (heroBookBtn) {
+    heroBookBtn.addEventListener('click', () => {
+        const email = heroEmail.value.trim();
+        if (email) {
+          window.location.href = 'https://cal.com/installhermes/15min?email=' + encodeURIComponent(email);
+        } else {
+          window.location.href = 'https://cal.com/installhermes/15min';
+        }
+      });
+    }
+    
+    // FAQ Accordion
+    const accordionHeaders = document.querySelectorAll('.accordion-header');
+    
+    accordionHeaders.forEach(header => {
+      header.addEventListener('click', () => {
+        const accContent = header.nextElementSibling;
+        const icon = header.querySelector('span:last-child');
+        const isOpen = !accContent.classList.contains('hidden');
+        
+        // Close all other accordions
+        document.querySelectorAll('.accordion-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.accordion-header span:last-child').forEach(i => {
+          i.textContent = '+';
+          i.classList.remove('rotate-45');
+        });
+        
+        // Toggle current
+        if (!isOpen) {
+          accContent.classList.remove('hidden');
+          icon.textContent = '×';
+          icon.classList.add('rotate-45');
+        }
+      });
+    });
+    
+    // Hero email form keypress
+    if (heroEmail) {
+      heroEmail.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+          heroBookBtn.click();
+        }
+      });
+    }
+  });
+</script>
+
+</body></html>
